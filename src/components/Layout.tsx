@@ -31,7 +31,7 @@ export function Layout({ children, currentPage, onNavigate, hideFooter }: Layout
               onClick={() => onNavigate('home')}
             >
               <img src={classfieldsLogo} alt="Classfields Logo" className="h-8 w-auto" />
-              <span className="text-2xl font-bold text-teal-600 hidden sm:block">PresentClassFields</span>
+              <span className="text-lg sm:text-2xl font-bold text-teal-600">Present ClassFields</span>
             </div>
 
             <div className="hidden md:flex space-x-8">
