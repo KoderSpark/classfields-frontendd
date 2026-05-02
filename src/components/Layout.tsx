@@ -30,8 +30,8 @@ export function Layout({ children, currentPage, onNavigate, hideFooter }: Layout
               className="cursor-pointer flex items-center space-x-2"
               onClick={() => onNavigate('home')}
             >
-              <img src={classfieldsLogo} alt="Classfields Logo" className="h-8 w-auto" />
-              <span className="text-lg sm:text-2xl font-bold text-teal-600">Present ClassFields</span>
+              <img src={classfieldsLogo} alt="Classifieds Logo" className="h-8 w-auto" />
+              <span className="text-lg sm:text-2xl font-bold text-teal-600">Present Classifieds</span>
             </div>
 
             <div className="hidden md:flex space-x-8">
@@ -156,7 +156,7 @@ export function Layout({ children, currentPage, onNavigate, hideFooter }: Layout
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <div>
-              <h3 className="text-xl font-bold mb-4">Classfields</h3>
+              <h3 className="text-xl font-bold mb-4">Classifieds</h3>
               <p className="text-gray-400 text-sm">
                 Connecting local service providers with customers who need them.
               </p>
@@ -195,7 +195,7 @@ export function Layout({ children, currentPage, onNavigate, hideFooter }: Layout
             </div>
           </div>
           <div className="border-t border-gray-800 mt-8 pt-8 text-center text-sm text-gray-400">
-            © 2025 Classfields. All rights reserved.
+            © 2025 Classifieds. All rights reserved.
           </div>
         </div>
       </footer>
